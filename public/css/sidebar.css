@@ -1,0 +1,145 @@
+/* Sidebar Container */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #f5f0e6; /* soft beige */
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Logo */
+.sidebar-logo {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #3d2b1f;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    background: #fffaf3;
+}
+
+/* Menu */
+.sidebar-menu {
+    flex: 1;
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 5px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    color: #4b3b2b;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+
+.sidebar-menu a:hover {
+    background-color: #f0e6d2;
+    color: #2d1f12;
+    box-shadow: inset 2px 0 0 #b89c7d;
+}
+
+.sidebar-menu a.active {
+    background-color: #e9dcc4;
+    font-weight: 600;
+    color: #2a1d0e;
+}
+
+.sidebar-menu svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* User Section */
+.sidebar-user {
+    background-color: #f8f5ef;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 15px 20px;
+    position: relative;
+}
+
+.user-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-name {
+    font-weight: 500;
+    color: #3b2a1a;
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #3b2a1a;
+    transition: transform 0.2s ease;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Dropdown */
+.user-dropdown {
+    position: absolute;
+    bottom: 60px;
+    left: 15px;
+    right: 15px;
+    background: #fffdf8;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4b3b2b;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 8px 10px;
+    transition: background 0.3s ease;
+}
+
+.user-dropdown a:hover {
+    background: #f5eadc;
+}
+
+/* Main layout */
+.layout-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #faf9f6;
+}
+
+.content-area {
+    flex: 1;
+    margin-left: 250px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fffefc;
+}
